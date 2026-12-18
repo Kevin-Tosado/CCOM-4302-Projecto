@@ -85,6 +85,11 @@ Here's the Portal and the Transition Code, there's one on each Level.
 
 <img width="410" height="231" alt="image" src="https://github.com/user-attachments/assets/5d61d2fd-c3d1-45d3-9914-ee912830cf6f" />
 
+This last one shows the Life script for the portal, you drag the object and then put PortalTransition.DestroyPortal, so when it dies it sends you to the next level
+
+<img width="354" height="273" alt="image" src="https://github.com/user-attachments/assets/4773b84d-e108-4f8f-a71d-f326b49d4a86" />
+
+
 
 # Levels
 
