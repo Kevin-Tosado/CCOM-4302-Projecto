@@ -7,9 +7,14 @@ you can also use your MOUSE to look left to right and by LEFT CLICKING you SHOOT
 # Gameplay
 Level 1 is pretty straight forward, you need to look around for the portal while avoiding giant rocks that deal damage to you, if you take too much damage you lose, find the portal and shoot it to proceed.
 Level 2 A bit harder, There are Statues that shoot lasers at you that deal damage, you have to avoid these lasers while trying to find the Portal to Shoot, the Statues can be destroyed if damaged enough.
-Level 3 Hardest Level Now theres both Boulders and Statues shooting at you at the same time, same thing, find the portal and destroy it, but be careful because you dont regenerate your health between levels >:) 
+Level 3 Hardest Level Now theres both Boulders and Statues shooting at you at the same time, same thing, find the portal and destroy it.
 If you manage to survive all the level, congratulations, YOU WIN!!!
 
+# Extra Info Gameplay
+Each Level the player has a Different Health Amount.
+Level 1 Player Health 300, Boulders deal 80 damage
+Level 2 Player Health 400, Towers deal 50 damage but can be destroyed in 5 shots
+Level 3 Player Health 500, Boulders deal 80 damage , Towers deal 50 damage they can still be destroyed in 5 shots
 
 # How it was Made
 First we have to start with the creation of the player character, the obstacles and the code that makes it all work. 
@@ -87,6 +92,11 @@ And Finally we got the Rock Prefab
 
 All this one has is the collider for when it hits the player with the same Auto Destroy and Contact Damager Scripts as the bullets but i has 2 capsule collider one for when it touches the floor and one for when it touches the player. There needed to be 2 because if not either it would fall through the floor or the player would take no damage from it.
 
+We also used a new ContactFloor Similar to damager so the Rock wouldn't break when touching the ground 
+
+<img width="463" height="284" alt="image" src="https://github.com/user-attachments/assets/630f789b-a6e2-4425-a97b-85b4cf5899b1" />
+
+
 We also used the WaveSpawner code we learned in class to spawn the rocks in certain intervals
 
 <img width="550" height="514" alt="image" src="https://github.com/user-attachments/assets/1a96bce6-a6a3-4bbc-91ba-020f5b14f67d" />
@@ -97,6 +107,7 @@ The last thing would be the Portal, all we gave it was a box collider and the Sc
 Here's the Portal and the Transition Code, there's one on each Level.
 
 <img width="404" height="361" alt="image" src="https://github.com/user-attachments/assets/8479a140-a257-46c3-ae02-5e6da9b8e8eb" />
+
 
 <img width="410" height="231" alt="image" src="https://github.com/user-attachments/assets/5d61d2fd-c3d1-45d3-9914-ee912830cf6f" />
 
@@ -126,5 +137,24 @@ If you destroy all portals you get the You Win Scene
 <img width="1158" height="477" alt="Screenshot 2026-12-18 003856" src="https://github.com/user-attachments/assets/e83e8fdb-582b-4018-a45d-af792393fd6b" />
 
 If you lose all your life you get the Game Over Scene
+
+# Now for the Final results for each Level Scene
+# Level 1
+This level only has the boulders that spawn to attack you. 
+Level 1 Player Health 300, Boulders deal 80 damage.
+
+<img width="723" height="401" alt="image" src="https://github.com/user-attachments/assets/22e3e023-0fa3-4e53-8c93-c5616094ff24" />
+
+# Level 2
+This Level only has the Totem Statues Attacking you.
+Level 2 Player Health 400, Towers deal 50 damage but can be destroyed in 5 shots.
+
+<img width="737" height="401" alt="image" src="https://github.com/user-attachments/assets/12790ffb-cadc-47a2-8c4c-e971ef485ec1" />
+
+# Level 3
+This level has both Boulders and Totems around.
+Level 3 Player Health 500, Boulders deal 80 damage , Towers deal 50 damage they can still be destroyed in 5 shots.
+
+<img width="743" height="419" alt="image" src="https://github.com/user-attachments/assets/90d545ca-3a4e-4f78-b06b-f4c314276e1e" />
 
  
