@@ -23,6 +23,11 @@ to make him work we gave him the previously created movement options created in 
 We also utilized the Player Input option in unity to make it posible. Heres the code for his movement, called SoldierMovement, apart from the movement it also contains the part for the animations, Idle and Running animations
 <img width="521" height="524" alt="image" src="https://github.com/user-attachments/assets/76045ad6-516a-453c-8005-d7dbee634fda" />
 
+Then the character was very floaty, so i added a gravity multiplier that can be changed in SoldierMovement.
+
+<img width="682" height="545" alt="image" src="https://github.com/user-attachments/assets/6a2a8fb1-cd02-4fef-9b58-52f59414b5ec" />
+
+
 Next is the code for his Shooting, we used the same shooting code as in class, nothing added.
 <img width="498" height="294" alt="image" src="https://github.com/user-attachments/assets/f3884f4b-ce97-4472-a65f-30a2b0ab4d54" />
 
@@ -43,6 +48,11 @@ For the animations we added a Parameter in the Animator Tab for the idle animati
 When your speed is above 0.1 you start running, while its below 0.1 you go back to your idle animation.
 
 We also gave the soldier a Life Value, if it reaches 0 you die and lose the game, we also gave the player a capsule collider so he can take the damage and have a collision box.
+
+As well as Using the GameMode code we Learned in class which checks the state of you health and sees if you died so it sends you to the Game Over Scene.
+
+<img width="556" height="481" alt="image" src="https://github.com/user-attachments/assets/ade8d933-37fc-4cdc-9bde-a1cfec2c3a18" />
+
 
 After the Player, we have the totem statue. We also got this from a premade asset in the unity asset store called Wooden Totem
 https://assetstore.unity.com/packages/3d/props/exterior/wooden-totem-7825 here we got the totem and its assets.
@@ -75,7 +85,12 @@ And Finally we got the Rock Prefab
 
 <img width="488" height="355" alt="image" src="https://github.com/user-attachments/assets/5020b958-9644-4b84-8f30-6fb5b6757225" />
 
-All this one has is the collider for when it hits the player with the same Auto Destroy and Contact Damager Scripts as the bullets.
+All this one has is the collider for when it hits the player with the same Auto Destroy and Contact Damager Scripts as the bullets but i has 2 capsule collider one for when it touches the floor and one for when it touches the player. There needed to be 2 because if not either it would fall through the floor or the player would take no damage from it.
+
+We also used the WaveSpawner code we learned in class to spawn the rocks in certain intervals
+
+<img width="550" height="514" alt="image" src="https://github.com/user-attachments/assets/1a96bce6-a6a3-4bbc-91ba-020f5b14f67d" />
+
 
 The last thing would be the Portal, all we gave it was a box collider and the Script for Life and one for the scene transition called PortalTransition.
 
@@ -102,7 +117,7 @@ For this project we build five diferent scenes to with different obstacles. For 
 
 For the third scene we have a mountainous green place that has both boulder and statues there to stop you from reaching the finish line: <img width="1147" height="431" alt="Screenshot 2026-12-18 003832" src="https://github.com/user-attachments/assets/25f3af57-6374-4d6d-b3e4-43d35f7f7ea8" />
 
-
+After Finishing each scene me made walls around the edges so the players doesn't just fall off randomly.
 
 For the last two scene we have the winners and losers outcome: <img width="1171" height="475" alt="Screenshot 2026-12-18 003912" src="https://github.com/user-attachments/assets/bba41328-bfa5-4d81-baca-edfbb4a0217e" />
 
