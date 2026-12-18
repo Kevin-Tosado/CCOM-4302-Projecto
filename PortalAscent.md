@@ -101,6 +101,10 @@ For the third scene we have a mountainous green place that has both boulder and 
 
 For the last two scene we have the winners and losers outcome: <img width="1171" height="475" alt="Screenshot 2026-12-18 003912" src="https://github.com/user-attachments/assets/bba41328-bfa5-4d81-baca-edfbb4a0217e" />
 
+If you destroy all portals you get the You Win Scene 
+
 <img width="1158" height="477" alt="Screenshot 2026-12-18 003856" src="https://github.com/user-attachments/assets/e83e8fdb-582b-4018-a45d-af792393fd6b" />
+
+If you lose all your life you get the Game Over Scene
 
  
