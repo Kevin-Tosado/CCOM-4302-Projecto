@@ -24,13 +24,12 @@ https://assetstore.unity.com/packages/3d/characters/toony-tiny-soldiers-demo-180
 
 <img width="476" height="376" alt="image" src="https://github.com/user-attachments/assets/16065308-8f66-4be9-b866-e6354b41f624" />
 
-to make him work we gave him the previously created movement options created in class, as well as the sprint, jump and dodge mechanics that we used for another one of the Homework. 
-We also utilized the Player Input option in unity to make it posible. Heres the code for his movement, called SoldierMovement, apart from the movement it also contains the part for the animations, Idle and Running animations
-<img width="521" height="524" alt="image" src="https://github.com/user-attachments/assets/76045ad6-516a-453c-8005-d7dbee634fda" />
 
-Then the character was very floaty, so i added a gravity multiplier that can be changed in SoldierMovement.
+To make him work we gave him the previously created movement options created in class, as well as the sprint, jump and dodge mechanics that we used for another one of the Homework. 
+We also utilized the Player Input option in unity to make it posible. Heres the code for his movement, called SoldierMovement, apart from the movement it also contains the part for the animations, Idle and Running animations. Then the character was very floaty, so i added a gravity multiplier for when it jumps up or comes back down that can be changed in SoldierMovement.
 
-<img width="682" height="545" alt="image" src="https://github.com/user-attachments/assets/6a2a8fb1-cd02-4fef-9b58-52f59414b5ec" />
+<img width="675" height="680" alt="image" src="https://github.com/user-attachments/assets/8c16518b-da43-4db9-8105-62bab07ec545" />
+
 
 
 Next is the code for his Shooting, we used the same shooting code as in class, nothing added.
