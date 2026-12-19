@@ -16,6 +16,9 @@ Level 1 Player Health 300, Boulders deal 80 damage
 Level 2 Player Health 400, Towers deal 50 damage but can be destroyed in 5 shots
 Level 3 Player Health 500, Boulders deal 80 damage , Towers deal 50 damage they can still be destroyed in 5 shots
 
+# Link to the code Google Drive
+
+
 # How it was Made
 First we have to start with the creation of the player character, the obstacles and the code that makes it all work. 
 
@@ -28,16 +31,17 @@ https://assetstore.unity.com/packages/3d/characters/toony-tiny-soldiers-demo-180
 To make him work we gave him the previously created movement options created in class, as well as the sprint, jump and dodge mechanics that we used for another one of the Homework. 
 We also utilized the Player Input option in unity to make it posible. Heres the code for his movement, called SoldierMovement, apart from the movement it also contains the part for the animations, Idle and Running animations. Then the character was very floaty, so i added a gravity multiplier for when it jumps up or comes back down that can be changed in SoldierMovement.
 
-<img width="675" height="680" alt="image" src="https://github.com/user-attachments/assets/8c16518b-da43-4db9-8105-62bab07ec545" />
+<img width="605" height="644" alt="image" src="https://github.com/user-attachments/assets/06878628-5993-4106-b854-0d1bbf0b70f2" />
 
 
 
 Next is the code for his Shooting, we used the same shooting code as in class, nothing added.
 <img width="498" height="294" alt="image" src="https://github.com/user-attachments/assets/f3884f4b-ce97-4472-a65f-30a2b0ab4d54" />
 
-Here's the one previously used for his Dodge
+Here's the one used for his Dodge
 
-<img width="535" height="471" alt="image" src="https://github.com/user-attachments/assets/a9eda94a-0dd0-4331-86ce-84d8915120f2" />
+<img width="622" height="634" alt="image" src="https://github.com/user-attachments/assets/3ca3d131-549e-4b37-b040-b2694d968192" />
+
 
 And here's the one used for his jumping
 
